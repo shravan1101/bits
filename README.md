@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Green Scheduler
 
 A Carbon-Aware scheduler for batch computing jobs. The system decides when and where to run heavy workloads based on the real-time carbon intensity of the power grid.
@@ -87,3 +88,6 @@ A Carbon-Aware scheduler for batch computing jobs. The system decides when and w
 ## Core Logic Engine
 - **Scenario A**: If the carbon intensity is low (< 150 gCO2/kWh), the job executes immediately in the local region.
 - **Scenario B**: If the intensity is high (>= 150 gCO2/kWh), the scheduler "hops" to a greener region (e.g., Mock Norway at 20 gCO2/kWh), and the frontend records the "Total Carbon Saved".
+=======
+# bits
+>>>>>>> 6941cad2eb18dac55e1b272e3f1b1612867a97c8
